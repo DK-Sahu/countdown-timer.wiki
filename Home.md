@@ -7,10 +7,10 @@ There are many real-life examples where it is used. For example, Online Exams, i
 
 **FEATURES**
 
-# RESET
-# STOP
-# PAUSE
-# RESUME
+RESET
+STOP
+PAUSE
+RESUME
 
 **The Project Details**
 
@@ -30,3 +30,9 @@ First press #PAUSE button , then set the new time and press the #RESET button .
 Then press the #RESUME button to start the new countdown.
 
 To close the #COMBOBOX of countdown timer press #STOP button.
+
+**INSTALLATION**
+PYTHON IDE
+TKINTER
+pip install tk
+
