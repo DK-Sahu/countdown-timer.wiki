@@ -34,6 +34,8 @@ To close the #COMBOBOX of countdown timer press #STOP button.
 **INSTALLATION**
 
 PYTHON IDE
+
 TKINTER
+
 pip install tk
 
